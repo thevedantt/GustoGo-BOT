@@ -226,5 +226,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ---
 
 <p align="center">
-  Built with ❤️ for <b>GustoGo</b>
+  Built  for <b>GustoGo</b>
 </p>
